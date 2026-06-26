@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Iniciar Sesión | Guerreros de Cristo</title>
+
+  <link rel="icon" href="assets/favicon.ico" type="image/x-icon" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="auth-page">
+  <div class="auth-bg"></div>
+
+  <div class="auth-card">
+    <a href="index.html" class="auth-back">
+      <i class="fas fa-arrow-left"></i> Volver al inicio
+    </a>
+
+    <div class="auth-logo">
+      <div class="auth-logo-icon">
+        <img src="assets/logo.png" alt="Logo Guerreros de Cristo" />
+      </div>
+      <div class="auth-logo-title">INTEGRANTES GC</div>
+      <div class="auth-logo-sub">Control de Rifas y Ventas</div>
+    </div>
+
+    <h1 class="auth-title">Iniciar Sesión</h1>
+    <p class="auth-desc">Ingresa con tu usuario y contraseña para registrar ventas y administrar la rifa.</p>
+
+    <!-- Mensajes de error/éxito -->
+    <div id="authMsg"></div>
+
+    <form class="auth-form" id="loginForm" onsubmit="handleLogin(event)">
+      <div class="form-row">
+        <label>
+          <span><i class="fas fa-user"></i> Usuario</span>
+          <input type="text" id="username" placeholder="Ingresa tu usuario" required autocomplete="username" />
+        </label>
+      </div>
+      <div class="form-row">
+        <label>
+          <span><i class="fas fa-lock"></i> Contraseña</span>
+          <div class="input-password-wrap">
+            <input type="password" id="password" placeholder="Ingresa tu contraseña" required autocomplete="current-password" />
+            <button type="button" class="toggle-pw" onclick="togglePassword()" aria-label="Mostrar contraseña">
+              <i class="fas fa-eye" id="eyeIcon"></i>
+            </button>
+          </div>
+        </label>
+      </div>
+      <button type="submit" class="btn btn-gold btn-lg btn-block" id="loginBtn">
+        <i class="fas fa-right-to-bracket"></i>Ingresar
+      </button>
+    </form>
+
+    <div class="auth-footer">
+      ¿No tienes cuenta? <a href="registro.html">Solicitar acceso</a>
+    </div>
+  </div>
+
+  <script src="js/supabase-client.js"></script>
+  <script src="js/auth.js"></script>
+  <script>
+    function togglePassword() {
+      const pw = document.getElementById('password');
+      const icon = document.getElementById('eyeIcon');
+      if (pw.type === 'password') {
+        pw.type = 'text';
+        icon.className = 'fas fa-eye-slash';
+      } else {
+        pw.type = 'password';
+        icon.className = 'fas fa-eye';
+      }
+    }
+  </script>
+</body>
+</html>

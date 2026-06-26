@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Campamentos y retiros espirituales de Guerreros de Cristo en Cajamarca." />
+  <title>Campamentos | Guerreros de Cristo</title>
+
+  <link rel="icon" href="assets/favicon.ico" type="image/x-icon" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <nav class="navbar scrolled" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">
+          <img src="assets/logo.png" alt="Logo Guerreros de Cristo" />
+        </div>
+        <div class="logo-text">
+          <span class="logo-main">Guerreros</span>
+          <span class="logo-sub">de Cristo</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html#inicio">Inicio</a></li>
+        <li><a href="index.html#nosotros">Nosotros</a></li>
+        <li><a href="index.html#servicios">Servicios</a></li>
+        <li><a href="campamentos.html" class="active">Campamentos</a></li>
+        <li><a href="index.html#galeria">Galería</a></li>
+        <li><a href="index.html#contacto">Contacto</a></li>
+        <li><a href="rifa.html">Rifas</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a class="btn-primary" href="login.html">
+          <i class="fas fa-right-to-bracket"></i>Ingresar
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <header class="camp-hero">
+    <div class="camp-hero-bg"></div>
+    <div class="container camp-hero-content">
+      <a href="index.html" class="camp-back" data-reveal>
+        <i class="fas fa-arrow-left"></i> Volver al Inicio
+      </a>
+      <span class="eyebrow" data-reveal>Retiros y Convivencias</span>
+      <h1 class="camp-title" data-reveal>NUESTROS <span class="text-gold">CAMPAMENTOS</span></h1>
+      <p class="camp-lead" data-reveal>
+        Espacios de desconexión y encuentro íntimo con Dios. Revive los mejores momentos
+        de nuestros últimos retiros espirituales y prepárate para los próximos eventos.
+      </p>
+    </div>
+  </header>
+
+  <main>
+    <section class="section camp-detail bg-white">
+      <div class="container">
+        <div class="camp-grid">
+          <div class="camp-gallery" data-reveal>
+            <div class="camp-main-img">
+              <img src="assets/roar.jpeg" alt="Campamento ROAR" id="campMainImage" />
+            </div>
+            <div class="camp-thumbs">
+              <button class="camp-thumb-btn active" type="button" data-camp-image="assets/roar.jpeg" aria-label="Ver foto principal del Campamento ROAR">
+                <img src="assets/roar.jpeg" alt="Miniatura Campamento ROAR" />
+              </button>
+              <button class="camp-thumb-btn" type="button" data-camp-image="assets/roar.jpg" aria-label="Ver segunda foto del Campamento ROAR">
+                <img src="assets/roar.jpg" alt="Miniatura de convivencia del Campamento ROAR" />
+              </button>
+              <button class="camp-thumb-btn" type="button" data-camp-image="assets/roar2.jpg" aria-label="Ver tercera foto del Campamento ROAR">
+                <img src="assets/roar2.jpg" alt="Miniatura de actividades del Campamento ROAR" />
+              </button>
+            </div>
+          </div>
+
+          <div class="camp-copy" data-reveal>
+            <div class="camp-date">
+              <i class="fas fa-calendar-days"></i>
+              <span>2 - 5 de Abril 2026</span>
+            </div>
+            <h2 class="section-title dark small">Campamento ROAR</h2>
+            <p class="camp-kicker">El León Vuelve a Rugir</p>
+            <p class="camp-text">
+              Un campamento transformador lleno de juegos interactivos, testimonios profundos
+              y momentos de oración inolvidables. Diseñado para jóvenes que quieren despertar
+              su liderazgo espiritual y renovar su fe con fuerza y valentía.
+            </p>
+
+            <div class="camp-features">
+              <div class="camp-feature"><i class="fas fa-gamepad"></i><span>Juegos Interactivos</span></div>
+              <div class="camp-feature"><i class="fas fa-heart"></i><span>Testimonios</span></div>
+              <div class="camp-feature"><i class="fas fa-praying-hands"></i><span>Actividades Espirituales</span></div>
+              <div class="camp-feature"><i class="fas fa-users"></i><span>Convivencia</span></div>
+            </div>
+
+            <div class="camp-actions">
+              <a href="https://wa.me/+51993790722" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-lg">
+                <i class="fab fa-whatsapp"></i>Consultar Cupo
+              </a>
+              <a href="index.html#contacto" class="btn btn-outline btn-lg camp-outline-dark">
+                <i class="fas fa-phone"></i>Contacto
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="eyebrow">Desde Cajamarca</span>
+          <div class="footer-brand-name">GUERREROS <span class="text-gold">DE CRISTO</span></div>
+          <p class="footer-brand-desc">Jóvenes cristianos comprometidos con la fe, la excelencia y el servicio a la comunidad.</p>
+          <div class="footer-socials">
+            <a href="https://www.facebook.com/profile.php?id=61565715748077" target="_blank" rel="noopener noreferrer" class="footer-social" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="footer-social" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.youtube.com/@gcproducciones-f4e" target="_blank" rel="noopener noreferrer" class="footer-social" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="https://www.tiktok.com/@guerreros.dc" target="_blank" rel="noopener noreferrer" class="footer-social" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Navegación</div>
+          <ul class="footer-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="index.html#servicios">Servicios</a></li>
+            <li><a href="campamentos.html">Campamentos</a></li>
+            <li><a href="rifa.html">Rifas</a></li>
+            <li><a href="login.html">Iniciar Sesión</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Contáctanos</div>
+          <ul class="footer-links">
+            <li><a href="tel:+51993790722"><i class="fas fa-phone"></i> +51 993 790 722</a></li>
+            <li><a href="https://wa.me/+51993790722" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i> WhatsApp</a></li>
+            <li><a href="index.html#contacto"><i class="fas fa-map-marker-alt"></i> Baños del Inka, Cajamarca</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> <span class="text-gold">Guerreros de Cristo</span>. Todos los derechos reservados.</p>
+        <p class="footer-credit">Hecho con <i class="fas fa-heart"></i> en Cajamarca, Perú</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="social-floating">
+    <a href="https://wa.me/+51993790722" target="_blank" rel="noopener noreferrer" title="WhatsApp" class="whatsapp"><i class="fab fa-whatsapp"></i></a>
+    <a href="https://www.facebook.com/share/1JYsYcG181" target="_blank" rel="noopener noreferrer" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+    <a href="https://www.tiktok.com/@guerreros.dc" target="_blank" rel="noopener noreferrer" title="TikTok"><i class="fab fa-tiktok"></i></a>
+    <a href="https://www.youtube.com/channel/UCB3gQ1sKj3gfNt4Eg9BmvyQ" target="_blank" rel="noopener noreferrer" title="YouTube"><i class="fab fa-youtube"></i></a>
+  </div>
+
+  <button class="back-to-top" id="backToTop" aria-label="Volver arriba">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

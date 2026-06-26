@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panel del Integrante | Guerreros de Cristo</title>
+  <link rel="icon" href="assets/favicon.ico" type="image/x-icon" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/panel.css" />
+</head>
+<body class="panel-page">
+
+  <!-- ══ TOPBAR ══ -->
+  <header class="p-topbar">
+    <div class="p-topbar-left">
+      <div class="p-logo">
+        <img src="assets/logo.png" alt="GC" />
+        <span>DE CRISTO</span>
+      </div>
+      <nav class="p-nav" id="pNav">
+        <a href="#" class="p-nav-link active" data-section="member" onclick="showSection('member',this);return false;">
+          <i class="fas fa-gauge-high"></i> Panel del Integrante
+        </a>
+        <a href="#" class="p-nav-link admin-only" data-section="admin" onclick="showSection('admin',this);return false;">
+          <i class="fas fa-shield-halved"></i> Panel Admin
+        </a>
+        <a href="index.html" class="p-nav-link">
+          <i class="fas fa-house"></i> Sitio Principal
+        </a>
+      </nav>
+    </div>
+    <div class="p-topbar-right">
+      <span class="p-user-chip"><i class="fas fa-user"></i> <span id="topbarUser">—</span></span>
+      <button class="p-btn p-btn-outline p-btn-sm" onclick="panelLogout()">
+        <i class="fas fa-right-from-bracket"></i> Salir
+      </button>
+      <button class="p-hamburger" id="pHamburger" onclick="toggleMobileMenu()">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- ══ SECCIÓN: PANEL DEL INTEGRANTE ══ -->
+  <main class="p-section active" id="section-member">
+
+    <div class="p-page-header">
+      <div>
+        <h1 class="p-page-title">Panel del Integrante</h1>
+        <p class="p-page-sub">Registra ventas de rifas y gestiona el estado de cobros.</p>
+      </div>
+      <button class="p-btn p-btn-outline" onclick="sincronizarDatos()">
+        <i class="fas fa-rotate"></i> SINCRONIZAR DATOS
+      </button>
+    </div>
+
+    <!-- Stats -->
+    <div class="p-stats-row">
+      <div class="p-stat-box">
+        <div class="p-stat-label">RIFAS VENDIDAS</div>
+        <div class="p-stat-value gold" id="statVendidas">0 / 2000</div>
+      </div>
+      <div class="p-stat-box">
+        <div class="p-stat-label">RECAUDADO (PAGADO)</div>
+        <div class="p-stat-value green" id="statRecaudado">S/. 0.00</div>
+        <div class="p-stat-sub">Efectivo en caja / entregado</div>
+      </div>
+      <div class="p-stat-box">
+        <div class="p-stat-label">PENDIENTE POR COBRAR</div>
+        <div class="p-stat-value red" id="statPendienteCobrar">S/. 0.00</div>
+        <div class="p-stat-sub">Compromisos pendientes</div>
+      </div>
+    </div>
+
+    <!-- Mapa + Formulario -->
+    <div class="p-main-grid">
+
+      <!-- Mapa de boletos -->
+      <div class="p-card">
+        <div class="p-card-header">
+          <div><i class="fas fa-map-pin" style="color:var(--gold)"></i> MAPA DE BOLETOS DISPONIBLES</div>
+        </div>
+        <p class="p-card-desc">
+          Los números en <span class="red-txt">rojo</span> ya están vendidos.
+          Los números en <span class="green-txt">verde</span> están libres, haz clic para seleccionarlo.
+        </p>
+        <div class="p-boleto-grid" id="boletoGrid">
+          <div style="padding:20px;color:rgba(255,255,255,.3);font-size:13px">Cargando mapa...</div>
+        </div>
+      </div>
+
+      <!-- Formulario -->
+      <div class="p-card">
+        <div class="p-card-header">
+          <div><i class="fas fa-plus-circle" style="color:var(--gold)"></i> REGISTRAR NUEVA VENTA</div>
+        </div>
+        <div id="regMsg" style="padding:0 18px"></div>
+        <form id="regForm" onsubmit="handleRegistrar(event)" autocomplete="off" style="padding:14px 18px 18px">
+          <div class="p-field">
+            <label>Boletos Seleccionados</label>
+            <div class="p-selected-display" id="selectedDisplay">
+              Elige uno o más números del mapa de la izquierda
+            </div>
+            <input type="hidden" id="selectedNums" />
+          </div>
+          <div class="p-field">
+            <label>Nombre del Cliente</label>
+            <input type="text" id="regNombre" placeholder="Nombre completo" required />
+          </div>
+          <div class="p-field">
+            <label>Teléfono del Cliente</label>
+            <input type="tel" id="regTelefono" placeholder="Número de celular" required />
+          </div>
+          <div class="p-field">
+            <label>Precio Total (S/.)</label>
+            <div class="p-price-row">
+              <input type="number" id="regPrecio" value="0" min="0" step="0.01" />
+              <label class="p-check-label">
+                <input type="checkbox" id="regPagado" /> ¿Ya pagó?
+              </label>
+            </div>
+          </div>
+          <button type="submit" class="p-btn p-btn-gold p-btn-full" id="regBtn">
+            CONFIRMAR REGISTRO
+          </button>
+        </form>
+      </div>
+
+    </div><!-- /p-main-grid -->
+
+    <!-- Tabla de ventas -->
+    <div class="p-card admin-only-block" style="margin-top:16px">
+      <div class="p-card-header">
+        <div><i class="fas fa-list" style="color:var(--gold)"></i> REGISTRO Y DETALLE DE VENTAS</div>
+        <div class="p-search-wrap">
+          <input type="text" id="ventasBuscar" placeholder="Buscar por número o cliente..." oninput="renderVentas()" />
+        </div>
+      </div>
+      <div id="ventasTabla">
+        <div class="p-table-empty">Cargando...</div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ══ SECCIÓN: PANEL ADMIN ══ -->
+  <main class="p-section" id="section-admin">
+
+    <div class="p-page-header">
+      <div>
+        <h1 class="p-page-title">Panel de Administración</h1>
+        <p class="p-page-sub">Gestiona usuarios, aprueba boletos y administra la rifa.</p>
+      </div>
+    </div>
+
+    <div class="p-tabs">
+      <button class="p-tab active" data-tab="tab-boletos" onclick="showTab('tab-boletos',this)">
+        <i class="fas fa-ticket"></i> Todos los Boletos
+      </button>
+      <button class="p-tab" data-tab="tab-solicitudes" onclick="showTab('tab-solicitudes',this)">
+        <i class="fas fa-inbox"></i> Solicitudes
+        <span class="p-badge" id="badgeSol"></span>
+      </button>
+      <button class="p-tab" data-tab="tab-usuarios" onclick="showTab('tab-usuarios',this)">
+        <i class="fas fa-users"></i> Usuarios
+        <span class="p-badge" id="badgeUsr"></span>
+      </button>
+      <button class="p-tab" data-tab="tab-sorteo" onclick="showTab('tab-sorteo',this)">
+        <i class="fas fa-trophy"></i> Sorteo
+      </button>
+    </div>
+
+    <div class="p-tab-content active" id="tab-boletos">
+      <div class="p-card">
+        <div class="p-card-header">
+          <div class="p-filter-row">
+            <button class="p-filter active" data-tf="todos"     onclick="setTF('todos',this)">Todos</button>
+            <button class="p-filter"        data-tf="aprobado"  onclick="setTF('aprobado',this)">Aprobados</button>
+            <button class="p-filter"        data-tf="pendiente" onclick="setTF('pendiente',this)">Pendientes</button>
+          </div>
+          <div class="p-search-wrap">
+            <input type="text" id="adminBuscar" placeholder="Buscar..." oninput="renderAdminBoletos()" />
+          </div>
+          <button class="p-btn p-btn-outline p-btn-sm" onclick="exportarCSV()">
+            <i class="fas fa-file-csv"></i> Exportar CSV
+          </button>
+        </div>
+        <div id="adminBoletosTabla"></div>
+        <div class="p-table-footer" id="adminBoletosFooter"></div>
+      </div>
+    </div>
+
+    <div class="p-tab-content" id="tab-solicitudes">
+      <div class="p-card">
+        <div id="solicitudesTabla"></div>
+      </div>
+    </div>
+
+    <div class="p-tab-content" id="tab-usuarios">
+      <div class="p-card">
+        <div id="usuariosTabla"></div>
+      </div>
+    </div>
+
+    <div class="p-tab-content" id="tab-sorteo">
+      <div class="p-sorteo-wrap">
+        <div class="p-sorteo-drum" id="sorteoDrum">
+          <div class="p-sorteo-num" id="sorteoNum">?</div>
+          <div class="p-sorteo-name" id="sorteoName">Presiona el botón para sortear</div>
+        </div>
+        <button class="p-btn p-btn-gold p-sorteo-btn" id="sorteoBtn" onclick="realizarSorteo()">
+          <i class="fas fa-shuffle"></i> ¡REALIZAR SORTEO!
+        </button>
+        <div id="sorteoHistorial" style="width:100%"></div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ══ MODAL: EDITAR ══ -->
+  <div class="p-modal-overlay" id="editModal">
+    <div class="p-modal">
+      <div class="p-modal-header">
+        <strong>Editar Boleto</strong>
+        <button class="p-modal-close" onclick="closeModal('editModal')"><i class="fas fa-xmark"></i></button>
+      </div>
+      <form id="editForm" onsubmit="handleEdit(event)">
+        <input type="hidden" id="editId" />
+        <div class="p-field-row">
+          <div class="p-field">
+            <label>N° Boleto</label>
+            <input type="number" id="editNum" required />
+          </div>
+          <div class="p-field">
+            <label>Estado</label>
+            <select id="editEstado">
+              <option value="pendiente">Pendiente</option>
+              <option value="aprobado">Aprobado</option>
+            </select>
+          </div>
+        </div>
+        <div class="p-field">
+          <label>Nombre del Cliente</label>
+          <input type="text" id="editNombre" required />
+        </div>
+        <div class="p-field-row">
+          <div class="p-field">
+            <label>Teléfono</label>
+            <input type="tel" id="editTel" />
+          </div>
+          <div class="p-field">
+            <label>Precio (S/.)</label>
+            <input type="number" id="editPrecio" min="0" step="0.01" />
+          </div>
+        </div>
+        <div class="p-field">
+          <label class="p-check-label" style="text-transform:none;letter-spacing:0;font-size:13px;color:rgba(255,255,255,.6)">
+            <input type="checkbox" id="editPagado" /> ¿Ya pagó?
+          </label>
+        </div>
+        <div class="p-modal-actions">
+          <button type="submit" class="p-btn p-btn-gold">Guardar cambios</button>
+          <button type="button" class="p-btn p-btn-outline" onclick="closeModal('editModal')">Cancelar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ══ MODAL: CONFIRMAR ══ -->
+  <div class="p-modal-overlay" id="confirmModal">
+    <div class="p-modal p-modal-sm">
+      <div class="p-modal-header">
+        <strong id="confirmTitle">¿Confirmar?</strong>
+        <button class="p-modal-close" onclick="closeModal('confirmModal')"><i class="fas fa-xmark"></i></button>
+      </div>
+      <p class="p-modal-text" id="confirmText"></p>
+      <div class="p-modal-actions">
+        <button class="p-btn p-btn-red" id="confirmOk">Confirmar</button>
+        <button class="p-btn p-btn-outline" onclick="closeModal('confirmModal')">Cancelar</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/supabase-client.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/panel.js?v=20260625"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/dashboard/member", "destination": "/panel", "permanent": true },
+    { "source": "/dashboard/admin", "destination": "/panel", "permanent": true },
+    { "source": "/auth/login", "destination": "/login", "permanent": true },
+    { "source": "/auth/registro", "destination": "/registro", "permanent": true }
+  ]
+}

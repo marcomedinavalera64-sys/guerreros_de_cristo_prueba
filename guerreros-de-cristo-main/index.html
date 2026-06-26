@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Más que un grupo, una familia: jóvenes en excelencia y servicio que te acompañan a descubrir, fortalecer y vivir tu fe en Dios." />
+  <title>Guerreros de Cristo | Jóvenes Cristianos</title>
+
+  <!-- Favicon -->
+  <link rel="icon" href="assets/favicon.ico" type="image/x-icon" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ════════════════════════════════════════════════════════════════
+       PRELOADER
+  ════════════════════════════════════════════════════════════════ -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-shield">
+        <i class="fas fa-shield-halved"></i>
+      </div>
+      <div class="preloader-text">GUERREROS DE CRISTO</div>
+      <div class="preloader-bar"><span></span></div>
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════════════════════════════
+       NAVBAR
+  ════════════════════════════════════════════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#inicio" class="logo">
+        <div class="logo-icon">
+          <img src="assets/logo.png" alt="Logo Guerreros de Cristo" />
+        </div>
+        <div class="logo-text">
+          <span class="logo-main">Guerreros</span>
+          <span class="logo-sub">de Cristo</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="campamentos.html">Campamentos</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="rifa.html">Rifas</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a class="btn-primary" href="login.html">
+          <i class="fas fa-right-to-bracket"></i>Ingresar
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ════════════════════════════════════════════════════════════════
+       HERO
+  ════════════════════════════════════════════════════════════════ -->
+  <section id="inicio" class="hero">
+    <video class="hero-video-bg" autoplay muted playsinline loop preload="auto">
+      <source src="assets/fondo.mp4" type="video/mp4" />
+    </video>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-grid-noise"></div>
+
+    <div class="container hero-content">
+      <div class="hero-left" data-reveal>
+        <span class="eyebrow"><i class="fas fa-location-dot"></i> Cajamarca, Perú</span>
+        <h1 class="hero-heading">
+          GUERREROS<br /><span class="text-gold">DE CRISTO</span>
+        </h1>
+        <p class="hero-body">
+          Más que un grupo, una <strong>familia</strong>: jóvenes en excelencia
+          y servicio que te acompañan a descubrir, fortalecer y vivir tu fe en Dios.
+        </p>
+
+        <div class="hero-group-img">
+          <img src="assets/guerrerostodos.jpg" alt="Equipo Guerreros de Cristo" />
+          <div class="hero-group-badge">
+            <i class="fas fa-heart"></i>
+            <div>
+              <strong>Una familia</strong>
+              <span>de jóvenes cristianos</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#servicios" class="btn btn-gold btn-lg">
+            <i class="fas fa-compass"></i>Nuestros Servicios
+          </a>
+          <a href="https://wa.me/+51993790722" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-lg">
+            <i class="fab fa-whatsapp"></i>WhatsApp
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="hero-stat-num" data-count="2" data-suffix="+">0</div>
+            <div class="hero-stat-label">Años activos</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-num" data-count="500" data-suffix="+">0</div>
+            <div class="hero-stat-label">Eventos</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-num" data-count="100" data-suffix="%">0</div>
+            <div class="hero-stat-label">Compromiso</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right" data-reveal>
+        <div class="hero-video-frame">
+          <video autoplay muted playsinline loop preload="auto">
+            <source src="assets/guerreros01.mp4" type="video/mp4" />
+          </video>
+          <div class="hero-video-pulse">
+            <span class="pulse-dot"></span>
+            <span>EN VIVO</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <a href="#nosotros" class="hero-scroll-down" aria-label="Deslizar abajo">
+      <span class="mouse"><span class="wheel"></span></span>
+      <span class="scroll-text">DESLIZA</span>
+    </a>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════════════
+       MARQUEE / TICKER
+  ════════════════════════════════════════════════════════════════ -->
+  <div class="marquee">
+    <div class="marquee-track">
+      <span><i class="fas fa-cross"></i> FE</span>
+      <span><i class="fas fa-hands-holding-child"></i> SERVICIO</span>
+      <span><i class="fas fa-star"></i> EXCELENCIA</span>
+      <span><i class="fas fa-people-group"></i> FAMILIA</span>
+      <span><i class="fas fa-heart"></i> AMOR</span>
+      <span><i class="fas fa-cross"></i> FE</span>
+      <span><i class="fas fa-hands-holding-child"></i> SERVICIO</span>
+      <span><i class="fas fa-star"></i> EXCELENCIA</span>
+      <span><i class="fas fa-people-group"></i> FAMILIA</span>
+      <span><i class="fas fa-heart"></i> AMOR</span>
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════════════════════════════
+       NOSOTROS
+  ════════════════════════════════════════════════════════════════ -->
+  <section id="nosotros" class="section nosotros bg-white">
+    <div class="container">
+      <div class="nosotros-grid">
+        <div class="nosotros-img-wrap" data-reveal>
+          <img src="assets/grupo.jpg" alt="Equipo Guerreros de Cristo" />
+          <div class="nosotros-img-badge">
+            <div class="badge-num">2+</div>
+            <div class="badge-label">Años sirviendo</div>
+          </div>
+        </div>
+        <div class="nosotros-text" data-reveal>
+          <span class="eyebrow dark">Quiénes somos</span>
+          <h2 class="section-title dark">Una familia<br />de jóvenes<br />cristianos</h2>
+          <div class="rule"></div>
+          <div class="nosotros-body">
+            <p>Somos un grupo de jóvenes comprometidos con los valores de la fe,
+              el servicio y la excelencia. Con <strong>más de 2 años de trayectoria</strong>,
+              hemos marcado la diferencia en Cajamarca a través de servicios profesionales
+              y un compromiso genuino con la calidad.</p>
+            <p>Nuestra misión es servir con integridad, demostrando que la fe y la
+              profesionalidad van de la mano, y crear momentos memorables para cada
+              persona que confía en nosotros.</p>
+          </div>
+
+          <div class="nosotros-features">
+            <div class="feature-item">
+              <div class="feature-icon"><i class="fas fa-cross"></i></div>
+              <div>
+                <h4>Fe viva</h4>
+                <p>Vivimos lo que creemos</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon"><i class="fas fa-medal"></i></div>
+              <div>
+                <h4>Excelencia</h4>
+                <p>Calidad en cada detalle</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon"><i class="fas fa-hand-holding-heart"></i></div>
+              <div>
+                <h4>Servicio</h4>
+                <p>Con el corazón abierto</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="nosotros-stats">
+            <div class="stat"><div class="stat-num">2</div><div class="stat-label">Años</div></div>
+            <div class="stat"><div class="stat-num">500+</div><div class="stat-label">Eventos</div></div>
+            <div class="stat"><div class="stat-num">100%</div><div class="stat-label">Satisfacción</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════════════
+       SERVICIOS
+  ════════════════════════════════════════════════════════════════ -->
+  <section id="servicios" class="section servicios bg-dark">
+    <div class="container">
+      <div class="title-block center" data-reveal>
+        <span class="eyebrow">Lo que hacemos</span>
+        <h2 class="section-title">Nuestros Servicios</h2>
+        <div class="rule center-rule"></div>
+        <p class="section-desc">Servicios profesionales con propósito. Cada proyecto es una
+          oportunidad para glorificar a Dios con talento y dedicación.</p>
+      </div>
+
+      <div class="servicios-grid">
+        <!-- Escolta de Honor -->
+        <article class="servicio-card" data-reveal>
+          <div class="servicio-img-wrap">
+            <img src="assets/escolta.jpg" alt="Escolta de Honor" />
+            <div class="servicio-num">01</div>
+          </div>
+          <div class="servicio-body">
+            <div class="servicio-icon"><i class="fas fa-users"></i></div>
+            <h3>Escolta de Honor</h3>
+            <p>Cadetes profesionales para tus eventos especiales: elegancia, puntualidad
+              y solemnidad garantizada.</p>
+            <div class="servicio-tags">
+              <span class="tag">Matrimonios</span>
+              <span class="tag">Quince años</span>
+              <span class="tag">Cumpleaños</span>
+              <span class="tag">Corporativos</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Transmisiones -->
+        <article class="servicio-card" data-reveal>
+          <div class="servicio-img-wrap">
+            <img src="assets/productora.jpg" alt="Transmisiones en Vivo" />
+            <div class="servicio-num">02</div>
+          </div>
+          <div class="servicio-body">
+            <div class="servicio-icon"><i class="fas fa-tower-broadcast"></i></div>
+            <h3>Transmisiones en Vivo</h3>
+            <p>Cobertura profesional en tiempo real de tus celebraciones religiosas y
+              eventos especiales.</p>
+            <div class="servicio-tags">
+              <span class="tag">Celebraciones</span>
+              <span class="tag">Servicios religiosos</span>
+              <span class="tag">Multiplataforma</span>
+              <span class="tag">Calidad 4K</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Productora Audiovisual -->
+        <article class="servicio-card" data-reveal>
+          <div class="servicio-img-wrap">
+            <img src="assets/filmacion.jpg" alt="Productora Audiovisual" />
+            <div class="servicio-num">03</div>
+          </div>
+          <div class="servicio-body">
+            <div class="servicio-icon"><i class="fas fa-film"></i></div>
+            <h3>Productora Audiovisual</h3>
+            <p>Videoclips, ediciones profesionales y contenido audiovisual de alta
+              calidad para tu marca o ministerio.</p>
+            <div class="servicio-tags">
+              <span class="tag">Videoclips</span>
+              <span class="tag">Edición</span>
+              <span class="tag">Motion Graphics</span>
+              <span class="tag">Contenido digital</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════════════
+       CTA RIFA (NUEVO)
+  ════════════════════════════════════════════════════════════════ -->
+  <section class="section rifa-cta bg-yellow">
+    <div class="container">
+      <div class="rifa-card" data-reveal>
+        <div class="rifa-left">
+          <span class="eyebrow dark"><i class="fas fa-ticket"></i> Rifa Pro-Fondos</span>
+          <h2 class="section-title dark small">Gran Rifa Anual</h2>
+          <p class="rifa-desc">¡Apoya a nuestro grupo juvenil y participa para ganar
+            increíbles premios! Cada boleto contribuye a hacer posibles nuestras
+            actividades y campamentos.</p>
+          <a href="rifa.html" class="btn btn-dark btn-lg">
+            <i class="fas fa-gift"></i>Ver Premios y Consultar Boleto
+          </a>
+        </div>
+        <div class="rifa-right">
+          <div class="rifa-info-box">
+            <i class="fas fa-ticket-alt"></i>
+            <h4>Valor del Boleto</h4>
+            <p class="rifa-price">S/. 5.00</p>
+          </div>
+          <div class="rifa-info-box">
+            <i class="fas fa-calendar-alt"></i>
+            <h4>Fecha del Sorteo</h4>
+            <p>30 de Julio</p>
+            <span class="rifa-time">8:00 PM</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════════════
+       GALERÍA
+  ════════════════════════════════════════════════════════════════ -->
+  <section id="galeria" class="section galeria bg-white">
+    <div class="container">
+      <div class="title-block center" data-reveal>
+        <span class="eyebrow dark">Momentos</span>
+        <h2 class="section-title dark">Galería</h2>
+        <div class="rule center-rule"></div>
+        <p class="section-desc dark">Cada imagen cuenta una historia de fe, servicio y
+          momentos inolvidables.</p>
+      </div>
+
+      <div class="galeria-grid" data-reveal>
+        <div class="galeria-item large" style="background-image:url('assets/escolta1.jpg')">
+          <div class="galeria-overlay"><p>Escolta de Honor</p></div>
+        </div>
+        <div class="galeria-item" style="background-image:url('assets/jl.jpg')">
+          <div class="galeria-overlay"><p>Transmisión en Vivo</p></div>
+        </div>
+        <div class="galeria-item" style="background-image:url('assets/boda.jpg')">
+          <div class="galeria-overlay"><p>Matrimonios</p></div>
+        </div>
+        <div class="galeria-item" style="background-image:url('assets/videoclip.jpg')">
+          <div class="galeria-overlay"><p>Videoclip</p></div>
+        </div>
+        <div class="galeria-item" style="background-image:url('assets/eventoEespecial.jpg')">
+          <div class="galeria-overlay"><p>Obras de Caridad</p></div>
+        </div>
+        <div class="galeria-item" style="background-image:url('assets/15.jpg')">
+          <div class="galeria-overlay"><p>Quince Años</p></div>
+        </div>
+        <div class="galeria-item" style="background-image:url('assets/productora1.jpg')">
+          <div class="galeria-overlay"><p>Producción</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════════════
+       TESTIMONIOS
+  ════════════════════════════════════════════════════════════════ -->
+  <section id="testimonios" class="section testimonios bg-dark">
+    <div class="container">
+      <div class="title-block center" data-reveal>
+        <span class="eyebrow">Nuestros clientes</span>
+        <h2 class="section-title">Testimonios</h2>
+        <div class="rule center-rule"></div>
+      </div>
+
+      <div class="testimonios-grid">
+        <div class="testimonio-card" data-reveal>
+          <div class="testimonio-quote-mark"><i class="fas fa-quote-left"></i></div>
+          <div class="testimonio-stars">★★★★★</div>
+          <p class="testimonio-text">Excelente servicio de escolta para nuestro matrimonio.
+            Profesionales, puntuales y muy atentos. Recomendamos ampliamente a Guerreros de Cristo.</p>
+          <div class="testimonio-author">
+            <div class="author-avatar"><i class="fas fa-user"></i></div>
+            <div>
+              <strong>Andrea & Carlos</strong>
+              <span>Matrimonio</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonio-card featured" data-reveal>
+          <div class="testimonio-quote-mark"><i class="fas fa-quote-left"></i></div>
+          <div class="testimonio-stars">★★★★★</div>
+          <p class="testimonio-text">Las transmisiones en vivo de la iglesia son de primera
+            calidad. El equipo técnico es muy profesional y se nota el compromiso con el trabajo.</p>
+          <div class="testimonio-author">
+            <div class="author-avatar gold"><i class="fas fa-user-tie"></i></div>
+            <div>
+              <strong>Pastor Juan</strong>
+              <span>Líder religioso</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonio-card" data-reveal>
+          <div class="testimonio-quote-mark"><i class="fas fa-quote-left"></i></div>
+          <div class="testimonio-stars">★★★★★</div>
+          <p class="testimonio-text">El videoclip que hicieron fue espectacular. Edición,
+            música, concepto: todo perfecto. Definitivamente volveremos a trabajar con ellos.</p>
+          <div class="testimonio-author">
+            <div class="author-avatar"><i class="fas fa-user"></i></div>
+            <div>
+              <strong>Marco Rodríguez</strong>
+              <span>Cliente audiovisual</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════════════
+       CONTACTO
+  ════════════════════════════════════════════════════════════════ -->
+  <section id="contacto" class="section contacto bg-white">
+    <div class="container">
+      <div class="title-block center" data-reveal>
+        <span class="eyebrow dark">Estamos para ti</span>
+        <h2 class="section-title dark">Contáctanos</h2>
+        <div class="rule center-rule"></div>
+        <p class="section-desc dark">¿Listo para vivir una experiencia inolvidable?
+          Escríbenos y hagamos historia juntos.</p>
+      </div>
+
+      <div class="contacto-grid">
+        <a href="tel:+51993790722" class="contacto-card" data-reveal>
+          <div class="contacto-icon"><i class="fas fa-phone"></i></div>
+          <h4>Teléfono</h4>
+          <p>+51 993 790 722</p>
+        </a>
+        <a href="https://wa.me/+51993790722" target="_blank" rel="noopener noreferrer" class="contacto-card" data-reveal>
+          <div class="contacto-icon"><i class="fab fa-whatsapp"></i></div>
+          <h4>WhatsApp</h4>
+          <p>+51 993 790 722</p>
+        </a>
+        <a href="https://www.facebook.com/profile.php?id=61565715748077" target="_blank" rel="noopener noreferrer" class="contacto-card" data-reveal>
+          <div class="contacto-icon"><i class="fab fa-facebook-f"></i></div>
+          <h4>Facebook</h4>
+          <p>Guerreros de Cristo</p>
+        </a>
+        <a href="https://www.tiktok.com/@guerreros.dc" target="_blank" rel="noopener noreferrer" class="contacto-card" data-reveal>
+          <div class="contacto-icon"><i class="fab fa-tiktok"></i></div>
+          <h4>TikTok</h4>
+          <p>Guerreros.dc</p>
+        </a>
+        <a href="https://www.youtube.com/@gcproducciones-f4e" target="_blank" rel="noopener noreferrer" class="contacto-card" data-reveal>
+          <div class="contacto-icon"><i class="fab fa-youtube"></i></div>
+          <h4>YouTube</h4>
+          <p>GC</p>
+        </a>
+        <div class="contacto-card" data-reveal>
+          <div class="contacto-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <h4>Ubicación</h4>
+          <p>Baños del Inka, Cajamarca</p>
+        </div>
+        <div class="contacto-card" data-reveal>
+          <div class="contacto-icon"><i class="fas fa-clock"></i></div>
+          <h4>Horario</h4>
+          <p>Lun–Sáb · 9am–6pm</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════ ·
+       FOOTER
+  ════════════════════════════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="eyebrow">Desde Cajamarca</span>
+          <div class="footer-brand-name">GUERREROS <span class="text-gold">DE CRISTO</span></div>
+          <p class="footer-brand-desc">Jóvenes cristianos comprometidos con la fe, la
+            excelencia y el servicio a la comunidad.</p>
+          <div class="footer-socials">
+            <a href="https://www.facebook.com/profile.php?id=61565715748077" target="_blank" rel="noopener noreferrer" class="footer-social" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="footer-social" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.youtube.com/@gcproducciones-f4e" target="_blank" rel="noopener noreferrer" class="footer-social" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="https://www.tiktok.com/@guerreros.dc" target="_blank" rel="noopener noreferrer" class="footer-social" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Navegación</div>
+          <ul class="footer-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="campamentos.html">Campamentos</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Contáctanos</div>
+          <ul class="footer-links">
+            <li><a href="tel:+51993790722"><i class="fas fa-phone"></i> +51 993 790 722</a></li>
+            <li><a href="https://wa.me/+51993790722" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i> WhatsApp</a></li>
+            <li><a href="#contacto"><i class="fas fa-map-marker-alt"></i> Baños del Inka, Cajamarca</a></li>
+            <li><a href="#contacto"><i class="fas fa-clock"></i> Lun–Sáb 9am–6pm</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> <span class="text-gold">Guerreros de Cristo</span>. Todos los derechos reservados.</p>
+        <p class="footer-credit">Hecho con <i class="fas fa-heart"></i> en Cajamarca, Perú</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ════════════════════════════════════════════════════════════════
+       FLOATING SOCIAL
+  ════════════════════════════════════════════════════════════════ -->
+  <div class="social-floating">
+    <a href="https://wa.me/+51993790722" target="_blank" rel="noopener noreferrer" title="WhatsApp" class="whatsapp"><i class="fab fa-whatsapp"></i></a>
+    <a href="https://www.facebook.com/share/1JYsYcG181" target="_blank" rel="noopener noreferrer" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+    <a href="https://www.tiktok.com/@guerreros.dc" target="_blank" rel="noopener noreferrer" title="TikTok"><i class="fab fa-tiktok"></i></a>
+    <a href="https://www.youtube.com/channel/UCB3gQ1sKj3gfNt4Eg9BmvyQ" target="_blank" rel="noopener noreferrer" title="YouTube"><i class="fab fa-youtube"></i></a>
+  </div>
+
+  <!-- ════════════════════════════════════════════════════════════════
+       BACK TO TOP
+  ════════════════════════════════════════════════════════════════ -->
+  <button class="back-to-top" id="backToTop" aria-label="Volver arriba">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Gran Rifa Pro-Fondos Guerreros de Cristo. ¡Apoya a nuestro grupo juvenil y gana increíbles premios! Valor del boleto S/. 5.00." />
+  <title>Gran Rifa Pro-Fondos | Guerreros de Cristo</title>
+
+  <link rel="icon" href="assets/favicon.ico" type="image/x-icon" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ════════════════════════════════════════════════════════════════
+       NAVBAR
+  ════════════════════════════════════════════════════════════════ -->
+  <nav class="navbar scrolled" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">
+          <img src="assets/logo.png" alt="Logo Guerreros de Cristo" />
+        </div>
+        <div class="logo-text">
+          <span class="logo-main">Guerreros</span>
+          <span class="logo-sub">de Cristo</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html#inicio">Inicio</a></li>
+        <li><a href="index.html#nosotros">Nosotros</a></li>
+        <li><a href="index.html#servicios">Servicios</a></li>
+        <li><a href="campamentos.html">Campamentos</a></li>
+        <li><a href="index.html#galeria">Galería</a></li>
+        <li><a href="index.html#contacto">Contacto</a></li>
+        <li><a href="rifa.html" class="active">Rifas</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a class="btn-primary" href="login.html">
+          <i class="fas fa-right-to-bracket"></i>Ingresar
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ════════════════════════════════════════════════════════════════
+       RIFA HERO
+  ════════════════════════════════════════════════════════════════ -->
+  <section class="rifa-hero">
+    <div class="rifa-hero-bg"></div>
+    <div class="rifa-hero-grid"></div>
+
+    <div class="container rifa-hero-content">
+      <span class="eyebrow" data-reveal><i class="fas fa-ticket"></i> Rifa Pro-Fondos</span>
+      <h1 class="rifa-hero-title" data-reveal>
+        GRAN RIFA<br /><span class="text-gold">PRO-FONDOS</span>
+      </h1>
+      <p class="rifa-hero-body" data-reveal>
+        ¡Apoya a nuestro grupo juvenil y participa para ganar increíbles premios!
+        Cada boleto contribuye a hacer posibles nuestras actividades y campamentos.
+      </p>
+
+      <div class="rifa-hero-meta" data-reveal>
+        <div class="rifa-meta-box">
+          <i class="fas fa-ticket-alt"></i>
+          <div>
+            <span>Valor del Boleto</span>
+            <strong>S/. 5.00</strong>
+          </div>
+        </div>
+        <div class="rifa-meta-box">
+          <i class="fas fa-calendar-alt"></i>
+          <div>
+            <span>Fecha del Sorteo</span>
+            <strong>30 de Julio · 8:00 PM</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="rifa-hero-actions" data-reveal>
+        <button class="btn btn-gold btn-lg" onclick="rifaOpenBuy()">
+          <i class="fas fa-cart-shopping"></i>Quiero Comprar
+        </button>
+        <button class="btn btn-outline btn-lg" onclick="rifaScrollToConsulta()">
+          <i class="fas fa-magnifying-glass"></i>Consulta tu Boleto
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════════════
+       PREMIOS
+  ════════════════════════════════════════════════════════════════ -->
+  <section class="section bg-dark rifa-premios">
+    <div class="container">
+      <div class="title-block center" data-reveal>
+        <span class="eyebrow">Lo que puedes ganar</span>
+        <h2 class="section-title">Premios</h2>
+        <div class="rule center-rule"></div>
+      </div>
+
+      <div class="premios-grid">
+        <div class="premio-card gold" data-reveal>
+          <div class="premio-medal">01</div>
+          <div class="premio-icon"><i class="fas fa-snowflake"></i></div>
+          <h3>Refrigeradora</h3>
+          <p>Un electrodoméstico esencial para tu hogar.</p>
+        </div>
+        <div class="premio-card" data-reveal>
+          <div class="premio-medal">02</div>
+          <div class="premio-icon"><i class="fas fa-fire-burner"></i></div>
+          <h3>Cocina</h3>
+          <p>Cocina a gas para preparar tus comidas favoritas.</p>
+        </div>
+        <div class="premio-card" data-reveal>
+          <div class="premio-medal">03</div>
+          <div class="premio-icon"><i class="fas fa-blender"></i></div>
+          <h3>Licuadora</h3>
+          <p>Prepara tus jugos y batidos favoritos.</p>
+        </div>
+        <div class="premio-card more" data-reveal>
+          <div class="premio-icon"><i class="fas fa-gift"></i></div>
+          <h3>¡Y muchos premios más!</h3>
+          <p>Apoya y descubre todos los premios que tenemos para ti.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════════════
+       CONSULTA TU BOLETO
+  ════════════════════════════════════════════════════════════════ -->
+  <section class="section bg-white" id="consulta">
+    <div class="container">
+      <div class="title-block center" data-reveal>
+        <span class="eyebrow dark">Verifica tu participación</span>
+        <h2 class="section-title dark">Consulta tu Boleto</h2>
+        <div class="rule center-rule"></div>
+        <p class="section-desc dark">Ingresa tu número de boleto o tu nombre para confirmar
+          que tu participación está registrada y aprobada.</p>
+      </div>
+
+      <div class="consulta-card" data-reveal>
+        <div class="consulta-tabs">
+          <button class="consulta-tab active" data-tab="numero" onclick="rifaSwitchTab('numero')">
+            <i class="fas fa-hashtag"></i>Por número
+          </button>
+          <button class="consulta-tab" data-tab="nombre" onclick="rifaSwitchTab('nombre')">
+            <i class="fas fa-user"></i>Por nombre
+          </button>
+        </div>
+
+        <div class="consulta-form" id="consultaForm">
+          <div class="consulta-input-wrap">
+            <i class="fas fa-hashtag"></i>
+            <input type="text" id="consultaInput" placeholder="Ej: 15" />
+          </div>
+          <button class="btn btn-gold btn-md" onclick="rifaBuscar()">
+            <i class="fas fa-magnifying-glass"></i>Buscar
+          </button>
+        </div>
+
+        <div class="consulta-resultado" id="consultaResultado">
+          <!-- Resultado se inyecta aquí -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════════════
+       MODAL: QUIERO COMPRAR
+  ════════════════════════════════════════════════════════════════ -->
+  <div class="modal-overlay" id="buyModal">
+    <div class="modal">
+      <button class="modal-close" onclick="rifaCloseBuy()" aria-label="Cerrar">
+        <i class="fas fa-xmark"></i>
+      </button>
+
+      <div class="modal-header">
+        <span class="eyebrow"><i class="fas fa-cart-shopping"></i> Registro de compra</span>
+        <h3>Quiero Comprar un Boleto</h3>
+        <p>Un integrante de Guerreros de Cristo se pondrá en contacto contigo para
+          coordinar la entrega de tu boleto.</p>
+      </div>
+
+      <!-- Estado 1: Formulario (público) -->
+      <form class="buy-form" id="buyForm" onsubmit="rifaSubmitCompra(event)">
+        <div class="form-row">
+          <label>
+            <span><i class="fas fa-hashtag"></i> Número de boleto deseado</span>
+            <input type="number" id="buyNumero" min="1" placeholder="Ej: 15" required />
+          </label>
+        </div>
+        <div class="form-row">
+          <label>
+            <span><i class="fas fa-user"></i> Nombre completo</span>
+            <input type="text" id="buyNombre" placeholder="Tu nombre y apellidos" required />
+          </label>
+        </div>
+        <div class="form-row two">
+          <label>
+            <span><i class="fas fa-phone"></i> Teléfono / WhatsApp</span>
+            <input type="tel" id="buyTelefono" placeholder="Ej: 993 790 722" required />
+          </label>
+          <label>
+            <span><i class="fas fa-id-card"></i> DNI</span>
+            <input type="text" id="buyDni" placeholder="Tu DNI" maxlength="8" />
+          </label>
+        </div>
+        <button type="submit" class="btn btn-gold btn-lg btn-block">
+          <i class="fas fa-paper-plane"></i>Enviar Solicitud
+        </button>
+        <p class="form-note">
+          <i class="fas fa-info-circle"></i>
+          Tu solicitud será revisada por un administrador. Aparecerá en la consulta
+          pública una vez aprobada.
+        </p>
+      </form>
+
+      <!-- Estado 2: Éxito (tras enviar) -->
+      <div class="buy-success hidden" id="buySuccess">
+        <div class="success-icon"><i class="fas fa-check"></i></div>
+        <h3>¡Solicitud Enviada!</h3>
+        <p>Gracias por apoyar a Guerreros de Cristo. Un integrante revisará tu solicitud
+          y se comunicará contigo pronto.</p>
+        <button class="btn btn-outline btn-md" onclick="rifaCloseBuy()">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="eyebrow">Desde Cajamarca</span>
+          <div class="footer-brand-name">GUERREROS <span class="text-gold">DE CRISTO</span></div>
+          <p class="footer-brand-desc">Jóvenes cristianos comprometidos con la fe, la
+            excelencia y el servicio a la comunidad.</p>
+          <div class="footer-socials">
+            <a href="https://www.facebook.com/profile.php?id=61565715748077" target="_blank" rel="noopener noreferrer" class="footer-social" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="footer-social" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.youtube.com/@gcproducciones-f4e" target="_blank" rel="noopener noreferrer" class="footer-social" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="https://www.tiktok.com/@guerreros.dc" target="_blank" rel="noopener noreferrer" class="footer-social" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Navegación</div>
+          <ul class="footer-links">
+            <li><a href="index.html">Volver al Inicio</a></li>
+            <li><a href="index.html#servicios">Servicios</a></li>
+            <li><a href="campamentos.html">Campamentos</a></li>
+            <li><a href="index.html#galeria">Galería</a></li>
+            <li><a href="rifa.html">Rifas</a></li>
+            <li><a href="login.html">Iniciar Sesión</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Contáctanos</div>
+          <ul class="footer-links">
+            <li><a href="tel:+51993790722"><i class="fas fa-phone"></i> +51 993 790 722</a></li>
+            <li><a href="https://wa.me/+51993790722" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i> WhatsApp</a></li>
+            <li><a href="index.html#contacto"><i class="fas fa-map-marker-alt"></i> Baños del Inka, Cajamarca</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> <span class="text-gold">Guerreros de Cristo</span>. Todos los derechos reservados.</p>
+        <p class="footer-credit">Hecho con <i class="fas fa-heart"></i> en Cajamarca, Perú</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <div class="social-floating">
+    <a href="https://wa.me/+51993790722" target="_blank" rel="noopener noreferrer" title="WhatsApp" class="whatsapp"><i class="fab fa-whatsapp"></i></a>
+  </div>
+
+  <button class="back-to-top" id="backToTop" aria-label="Volver arriba">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="js/main.js"></script>
+  <script src="js/supabase-client.js"></script>
+  <script src="js/rifa.js"></script>
+</body>
+</html>

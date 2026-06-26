@@ -1,0 +1,10 @@
+nul
+node_modules/
+.vercel/
+.env
+.env.*
+dist/
+build/
+*.log
+Thumbs.db
+.DS_Store

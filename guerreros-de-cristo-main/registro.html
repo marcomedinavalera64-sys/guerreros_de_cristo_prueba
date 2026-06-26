@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solicitar Acceso | Guerreros de Cristo</title>
+
+  <link rel="icon" href="assets/favicon.ico" type="image/x-icon" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="auth-page">
+  <div class="auth-bg"></div>
+
+  <div class="auth-card">
+    <a href="index.html" class="auth-back">
+      <i class="fas fa-arrow-left"></i> Volver al inicio
+    </a>
+
+    <div class="auth-logo">
+      <div class="auth-logo-icon">
+        <img src="assets/logo.png" alt="Logo Guerreros de Cristo" />
+      </div>
+      <div class="auth-logo-title">INTEGRANTES GC</div>
+      <div class="auth-logo-sub">Solicitar Acceso</div>
+    </div>
+
+    <h1 class="auth-title">Únete al equipo</h1>
+    <p class="auth-desc">Completa tus datos. Un administrador revisará tu solicitud y la aprobará.</p>
+
+    <div id="authMsg"></div>
+
+    <form class="auth-form" id="registroForm" onsubmit="handleRegistro(event)">
+      <div class="form-row">
+        <label>
+          <span><i class="fas fa-user"></i> Nombre completo</span>
+          <input type="text" id="nombre_completo" placeholder="Ej: Marco Medina" required />
+        </label>
+      </div>
+      <div class="form-row">
+        <label>
+          <span><i class="fas fa-envelope"></i> Correo electrónico</span>
+          <input type="email" id="email" placeholder="tu@correo.com" required autocomplete="email" />
+        </label>
+      </div>
+      <div class="form-row two">
+        <label>
+          <span><i class="fas fa-lock"></i> Contraseña</span>
+          <input type="password" id="password" placeholder="Mínimo 6 caracteres" required minlength="6" autocomplete="new-password" />
+        </label>
+        <label>
+          <span><i class="fas fa-lock"></i> Confirmar</span>
+          <input type="password" id="password2" placeholder="Repite la contraseña" required autocomplete="new-password" />
+        </label>
+      </div>
+      <button type="submit" class="btn btn-gold btn-lg btn-block" id="registroBtn">
+        <i class="fas fa-paper-plane"></i>Enviar Solicitud
+      </button>
+    </form>
+
+    <!-- Estado de éxito: cuenta pendiente -->
+    <div class="pending-notice hidden" id="pendingNotice">
+      <i class="fas fa-clock"></i>
+      <h3>¡Solicitud enviada!</h3>
+      <p>Tu cuenta quedó en estado <strong>pendiente</strong>. Cuando un administrador la apruebe,
+        podrás iniciar sesión. Te avisaremos por correo.</p>
+      <a href="login.html" class="btn btn-outline btn-md" style="margin-top:18px">
+        <i class="fas fa-right-to-bracket"></i>Ir a Iniciar Sesión
+      </a>
+    </div>
+
+    <div class="auth-footer">
+      ¿Ya tienes cuenta? <a href="login.html">Iniciar sesión</a>
+    </div>
+  </div>
+
+  <script src="js/supabase-client.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
